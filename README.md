@@ -1,148 +1,132 @@
 ﻿<div align="center">
 
-# 👋 Hi, I'm Karthik Jr
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Karthik Jr — Security Systems & AI Engineer" src="./assets/banner-dark.svg" width="840" />
+</picture>
 
-### 🛡️ Aspiring SOC Analyst &nbsp;|&nbsp; 💻 Web Developer
+<br/>
 
-*Learning to detect threats, building things that work, and shipping them for real.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-karthikjr.web.app-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://karthikjr.web.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-karthikjr11-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthikjr11)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:loyolaignatiuskarthik@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=Karthikjr48&label=Profile%20views&color=0A66C2&style=flat-square)
+[karthikjr.web.app](https://karthikjr.web.app/) &nbsp;·&nbsp;
+[hackerone.com/karthikjr](https://hackerone.com/karthikjr) &nbsp;·&nbsp;
+[linkedin.com/in/karthikjr48](https://www.linkedin.com/in/karthikjr48/) &nbsp;·&nbsp;
+[x.com/karthikjr_11](https://x.com/karthikjr_11) &nbsp;·&nbsp;
+[devpost](https://devpost.com/loyolaignatiuskarthik) &nbsp;·&nbsp;
+`karthikjr11@outlook.com`
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+Security-driven software and AI systems engineer studying B.Sc. Computer Science at Loyola College, Chennai (2024–2027). Focus sits at the boundary between defensive telemetry (packet forensics, SIEM correlation, OWASP remediation) and production backend systems that enforce strict trust boundaries.
 
-I'm a **Computer Science student at Loyola College, Chennai** (2024 – 2027) with a strong interest in **cybersecurity, networking and cloud**. I practise with tools like **Wireshark** and **Nmap**, learn through hands-on labs, and build real web projects on the side, including freelance e-commerce work for a client.
-
-- 🔭 Working toward a role as a **SOC Analyst**
-- 🌱 Currently learning: threat detection, network traffic analysis, AWS security basics
-- 🛒 Freelance **Shopify developer**, delivering client stores end to end
-- 🤖 Recently built an **AI + PayPal** project for the PayPal AI Hackathon 2026
-- 🗣️ Languages: English, Tamil
+Currently building **AegisFlow** (zero-egress SOC automation on Atlassian Forge) and maintaining **Transaction-Autopilot**, alongside web security testing on HackerOne.
 
 ---
 
-## 🚀 Featured Projects
+### Selected Systems
 
-### 🤖 [Transaction-Autopilot](https://github.com/Karthikjr48/transaction-autopilot)
-**PayPal Commerce Merchant Portal & Autonomous AI Agent** · *PayPal AI Hackathon 2026*
-
-Autonomous PayPal Orders v2 forensics, intelligent dispute defense and AI-powered customer payment recovery. It has a security-first design with HttpOnly sessions, CSRF protection, OAuth 2.0 and signed webhook verification, and ships with **145 automated tests**.
-
-`React 19` `TypeScript` `Node.js` `Express` `PayPal API` `Groq AI` `Tailwind CSS`
-
-[🔗 Repository](https://github.com/Karthikjr48/transaction-autopilot) · [🚀 Live Demo](https://transaction-autopilot.onrender.com)
-
----
-
-### 🍔 Foodo: Online Food Ordering Platform
-A full-featured food ordering web app built **from scratch with no frameworks**. All business logic is handled server-side.
-
-- User registration and login, dynamic menu browsing by category, cart, wishlist and order placement
-- Normalized MySQL schema and a secure config layer
-- Basic security practices applied to reduce common vulnerabilities
-
-`HTML5` `CSS3` `PHP` `MySQL` `XAMPP`
-
-[🌐 Live Demo](https://foodo.cu.ma/index.php) · [🌐 Mirror](https://foodo.byethost22.com/index.php)
-
----
-
-### 🛍️ Yalvista.rocks: Freelance Shopify Store
-Built and deployed a complete **Shopify e-commerce website** for a client: product setup, theme customization, store maintenance, performance monitoring and bug fixes. It was delivered independently, from start to finish.
-
-`Shopify` `Liquid / Themes` `UX & Layout`
-
----
-
-## 🧰 Tech & Tools
-
-**Cybersecurity & Networking**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-*Concepts:* CIA Triad · Threats & Vulnerabilities · TCP/IP · DNS · HTTP
-
-**Cloud**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-*EC2 and S3 basics*
-
-**Web Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Platforms & CMS**
-
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Wix](https://img.shields.io/badge/Wix-0C6EFC?style=for-the-badge&logo=wix&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<table>
+  <thead>
+    <tr>
+      <th width="26%">System</th>
+      <th width="49%">Architecture &amp; Engineering</th>
+      <th width="25%">Verification &amp; Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/Karthikjr48/transaction-autopilot">transaction-autopilot</a></strong><br/>
+        <sub><a href="https://transaction-autopilot.onrender.com">Live</a> · <a href="https://devpost.com/software/transaction-autopilot">Devpost</a> · <a href="https://youtu.be/9OifuYrkzus">Video</a></sub>
+      </td>
+      <td>
+        Autonomous PayPal Orders v2 checkout forensics, Customer Disputes API v1 rebuttal synthesis, and idempotent Resend payment recovery. Separates public merchant state from internal operator telemetry across dual ports (<code>3000</code> / <code>5000</code>) with HMAC-SHA256 webhook verification and zero-dollar financial scrubbing.
+      </td>
+      <td>
+        <code>145/145</code> passing checks (OAuth, security, role isolation, privacy)<br/>
+        <sub>React 19 · TypeScript · Express · Groq LPU</sub>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>AegisFlow</strong><br/>
+        <sub>Codegeist 2026 Build · Private Dev</sub>
+      </td>
+      <td>
+        Zero-egress SOC War Room running natively on Atlassian Forge. Correlates Jira incidents, Confluence runbooks, and Teamwork Graph responders using in-tenant Claude inference (<code>@forge/llm</code>), triggers background triage on issue creation, spawns containment subtasks, and exposes 6 tools over Atlassian MCP (<code>rovo:mcp</code> + <code>SKILL.md</code>).
+      </td>
+      <td>
+        <code>Runs on Atlassian</code> eligible (zero external data egress)<br/>
+        <sub>Atlassian Forge · Rovo · MCP · React</sub>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong><a href="https://github.com/Karthikjr48/loyola-ai-assistant">loyola-ai-assistant</a></strong><br/>
+        <sub><a href="https://chatbotloyola.pages.dev/">Live Deployment</a></sub>
+      </td>
+      <td>
+        Dual-LLM institutional assistant for Loyola College featuring Groq LLaMA-3.1 and Gemini routing, offline JSON knowledge-base fallback for zero-downtime operation, and strict institutional response guardrails.
+      </td>
+      <td>
+        Edge-deployed on Cloudflare Pages<br/>
+        <sub>JavaScript · Groq · Gemini · Cloudflare</sub>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Security Tooling &amp; Client Web</strong><br/>
+        <sub><a href="https://karthikjr.web.app/cybersecurity.html">Security Overview</a> · <a href="https://github.com/Karthikjr48/foodo">foodo</a></sub>
+      </td>
+      <td>
+        Asynchronous Python/FastAPI heuristic web scanner for reflected XSS, SQLi indicators, and missing security headers; plus hardened PHP 8 / MySQL PDO transactional architecture (<code>foodo</code>) and bespoke Shopify Liquid storefront engineering (Yalvista).
+      </td>
+      <td>
+        Defensive &amp; full-stack delivery<br/>
+        <sub>Python 3 · FastAPI · PHP 8 · MySQL · Liquid</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
-## 🎓 Education & Certifications
+### Live Telemetry
 
-| | |
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img alt="Live GitHub Repository and Language Telemetry" src="./assets/telemetry-dark.svg" width="840" />
+</picture>
+
+</div>
+
+---
+
+### Technical Matrix
+
+| Domain | Tooling &amp; Standards |
 |---|---|
-| 🎓 **B.Sc. Computer Science** | Loyola College, Chennai · June 2024 – April 2027 |
-| ☁️ **AWS Academy Graduate** | Cloud Foundations (AWS) |
-| 🛡️ **Deloitte Australia** | Cyber Job Simulation (Forage) |
+| **Security &amp; Forensics** | Wireshark, tcpdump, Suricata / Snort, Splunk SIEM, MITRE ATT&amp;CK, NIST SP 800-61r2, OWASP Top 10, HackerOne |
+| **AI &amp; Agent Protocols** | Atlassian Forge (`@forge/llm`, Rovo Agents), Model Context Protocol (`rovo:mcp`), `SKILL.md`, Groq LPU, Gemini API |
+| **Backend &amp; Data** | TypeScript, JavaScript, Node.js, Express, Python 3, FastAPI, PHP 8, MySQL (PDO), PayPal Orders v2 &amp; Disputes API |
+| **Frontend &amp; Infra** | React 19, Tailwind CSS, Shopify Liquid, Cloudflare Workers / Pages, Firebase Hosting, Render, GitHub Actions |
 
 ---
 
-## 📊 GitHub Stats
+### Education &amp; Credentials
 
-<div align="center">
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Karthikjr48&show_icons=true&theme=default&hide_border=true" alt="Karthik's GitHub stats" />
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Karthikjr48&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=Karthikjr48&theme=default&hide_border=true" alt="GitHub Streak Stats" />
-
-</div>
+- **B.Sc. Computer Science** — Loyola College (Autonomous), Chennai (`2024 – 2027`)
+- **AWS Academy Graduate** — Cloud Foundations (`2024`)
+- **Deloitte Australia** — Cyber Job Simulation, Forage (`2024`)
+- **HackerOne** — Security Researcher Profile ([`hackerone.com/karthikjr`](https://hackerone.com/karthikjr))
 
 ---
 
-## 🎯 What I'm Aiming For
-
-- Land a **SOC Analyst** role: monitoring, triage, incident response
-- Go deeper into **SIEM tools, log analysis and threat hunting**
-- Keep building **secure, real-world web apps** that mix development with security thinking
-
----
-
-## 📫 Let's Connect
-
-I'm open to **internships, entry-level SOC / security roles and freelance web projects**.
-
-- 🌐 Portfolio: [karthikjr.web.app](https://karthikjr.web.app)
-- 💼 LinkedIn: [linkedin.com/in/karthikjr11](https://www.linkedin.com/in/karthikjr11)
-- 📧 Email: [loyolaignatiuskarthik@gmail.com](mailto:loyolaignatiuskarthik@gmail.com)
-
-<div align="center">
-
-⭐ *If you like my work, drop a star on a repo. Thanks for stopping by!* ⭐
-
-</div>
+```sh
+curl -s https://karthikjr.web.app/api/profile.json
+```
