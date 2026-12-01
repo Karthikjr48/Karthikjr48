@@ -1,0 +1,38 @@
+<svg width="424" height="224" viewBox="0 0 424 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AegisFlow — Zero-Egress Atlassian Forge SOC War Room">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+  <defs>
+    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 20) rotate(135) scale(220 160)">
+      <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="422.5" height="222.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="421" height="221" rx="11" fill="url(#amberGlow)"/>
+
+  <!-- Header -->
+  <text x="22" y="28" fill="#c8a96e" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">02 // CODEGEIST 2026 ACTIVE BUILD</text>
+  <text x="402" y="28" fill="#10b981" font-size="10" font-weight="600" text-anchor="end" class="mono">ZERO EGRESS</text>
+
+  <text x="22" y="54" fill="#f5f2ec" font-size="19" font-weight="700" letter-spacing="-0.02em" class="sans">AegisFlow SOC War Room</text>
+  <text x="22" y="75" fill="#a1a1aa" font-size="12" class="sans">In-tenant Atlassian Forge security triage correlating</text>
+  <text x="22" y="91" fill="#a1a1aa" font-size="12" class="sans">Jira alerts, Confluence runbooks &amp; Teamwork Graph.</text>
+
+  <!-- Mini SOC War Room Telemetry Card with Blast Radius Gauge -->
+  <rect x="22" y="106" width="380" height="76" rx="8" fill="#101014" stroke="#27272a"/>
+  <!-- Circular Blast Radius Arc Gauge -->
+  <circle cx="58" cy="144" r="22" stroke="#27272a" stroke-width="4.5" fill="none"/>
+  <circle cx="58" cy="144" r="22" stroke="#c8a96e" stroke-width="4.5" stroke-dasharray="126 138" stroke-linecap="round" transform="rotate(-90 58 144)" fill="none"/>
+  <text x="58" y="147" fill="#f5f2ec" font-size="11.5" font-weight="700" text-anchor="middle" class="mono">94</text>
+
+  <text x="94" y="126" fill="#e4e4e7" font-size="10.5" font-weight="600" class="mono">TA0006 · MITRE Credential Access</text>
+  <text x="94" y="145" fill="#a1a1aa" font-size="10.5" class="mono">@forge/llm Claude · Runs on Atlassian</text>
+  <text x="94" y="164" fill="#a1a1aa" font-size="10.5" class="mono">6 MCP tools · Subtasks · SOC2 Postmortem</text>
+
+  <!-- Footer Stack -->
+  <text x="22" y="205" fill="#71717a" font-size="10.5" class="mono">Forge · Rovo Agent · MCP · SKILL.md · React</text>
+  <text x="402" y="205" fill="#c8a96e" font-size="10.5" font-weight="600" text-anchor="end" class="mono">IN BUILD</text>
+</svg>
