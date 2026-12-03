@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Karthikjr48/transaction-autopilot"><img src="./assets/card-autopilot.svg" width="49%" alt="Transaction-Autopilot — Autonomous PayPal Orders v2 & AI Disputes Engine" /></a> <a href="https://karthikjr.web.app/projects.html"><img src="./assets/card-aegisflow.svg" width="49%" alt="AegisFlow — Zero-Egress Atlassian Forge SOC War Room" /></a>
+  <a href="https://github.com/Karthikjr48/transaction-autopilot"><img src="./assets/card-autopilot.svg" width="49%" alt="Transaction-Autopilot — Autonomous PayPal Orders v2 & AI Disputes Engine" /></a> <a href="https://github.com/Karthikjr48/aegisflow"><img src="./assets/card-aegisflow.svg" width="49%" alt="AegisFlow — Zero-Egress Atlassian Forge SOC War Room" /></a>
 </p>
 
 <p align="center">

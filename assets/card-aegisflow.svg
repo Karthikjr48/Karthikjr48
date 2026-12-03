@@ -34,5 +34,5 @@
 
   <!-- Footer Stack -->
   <text x="22" y="205" fill="#71717a" font-size="10.5" class="mono">Forge · Rovo Agent · MCP · SKILL.md · React</text>
-  <text x="402" y="205" fill="#c8a96e" font-size="10.5" font-weight="600" text-anchor="end" class="mono">IN BUILD</text>
+  <text x="402" y="205" fill="#c8a96e" font-size="10.5" font-weight="600" text-anchor="end" class="mono">OPEN SOURCE ↗</text>
 </svg>
