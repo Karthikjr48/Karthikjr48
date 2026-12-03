@@ -64,8 +64,8 @@ def fetch_contributions() -> dict[str, Any]:
         cells_sorted = sorted(cells, key=lambda item: item[0])
         total_match = re.search(r"([0-9,]+)\s+contributions\s+in\s+the\s+last\s+year", raw)
         total_year = total_match.group(1) if total_match else str(len([c for c in cells_sorted if c[1] != "0"]))
-        # Keep trailing 25 weeks (175 days) aligned to 7-day columns
-        recent = cells_sorted[-175:]
+        # Keep trailing 14 weeks (98 days) aligned to full-width columns
+        recent = cells_sorted[-98:]
         active_days = sum(1 for _, lvl in cells_sorted if int(lvl) > 0)
         return {"total_year": total_year, "active_days": active_days, "cells": recent}
     except Exception:
@@ -106,22 +106,23 @@ def render_svg(contrib: dict[str, Any], repo_info: dict[str, Any]) -> str:
     """Build 860x192 Bento telemetry SVG matching hero/project cards."""
     cells: list[tuple[str, int]] = [(d, int(l)) for d, l in contrib["cells"]]
     heatmap_rects: list[str] = []
-    cols = max(1, (len(cells) + 6) // 7)
     start_x = 26
-    start_y = 64
-    step = 15.5
-    size = 11.5
+    start_y = 60
+    step_x = 27.6
+    step_y = 15.2
+    rect_w = 19.0
+    rect_h = 11.4
 
     for idx, (date_str, lvl) in enumerate(cells):
         col = idx // 7
         row = idx % 7
-        cx = start_x + (col * step)
-        cy = start_y + (row * step)
+        cx = start_x + (col * step_x)
+        cy = start_y + (row * step_y)
         fill = HEATMAP_LEVELS.get(lvl, HEATMAP_LEVELS[0])
         stroke = "#c8a96e" if lvl == 4 else "#27272a"
-        stroke_op = "0.65" if lvl == 4 else "0.5"
+        stroke_op = "0.7" if lvl == 4 else "0.55"
         heatmap_rects.append(
-            f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{size}" height="{size}" rx="2.5" '
+            f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{rect_w:.1f}" height="{rect_h:.1f}" rx="3" '
             f'fill="{fill}" stroke="{stroke}" stroke-opacity="{stroke_op}" stroke-width="0.6">'
             f'<title>{html.escape(date_str)}: level {lvl}</title></rect>'
         )
@@ -173,7 +174,7 @@ def render_svg(contrib: dict[str, Any], repo_info: dict[str, Any]) -> str:
   <line x1="442" y1="22" x2="442" y2="174" stroke="#1f1f23" stroke-width="1"/>
 
   <!-- Left Header -->
-  <text x="26" y="34" fill="#c8a96e" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">CONTRIBUTION CADENCE // 25W</text>
+  <text x="26" y="34" fill="#c8a96e" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">CONTRIBUTION CADENCE // 14W</text>
   <text x="414" y="34" fill="#e4e4e7" font-size="10.5" font-weight="600" text-anchor="end" class="mono">{html.escape(contrib['total_year'])} (1Y)</text>
   <line x1="26" y1="46" x2="414" y2="46" stroke="#1f1f23"/>
 

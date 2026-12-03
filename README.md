@@ -11,7 +11,15 @@
 </p>
 
 <p align="center">
-  <img src="./assets/telemetry-bento.svg" width="100%" alt="Live 25-Week Contribution Cadence & Source Language Footprint" />
+  <a href="https://karthikjr.web.app/cybersecurity.html"><img src="./assets/card-stack.svg" width="49%" alt="Systems, Security & Agentic Stack" /></a> <a href="https://karthikjr.web.app/assets/Karthik_P_Resume.pdf"><img src="./assets/card-credentials.svg" width="49%" alt="Education, AWS Academy & Deloitte Cyber Credentials" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/telemetry-bento.svg" width="100%" alt="Live 14-Week Contribution Cadence & Source Language Footprint" />
+</p>
+
+<p align="center">
+  <a href="https://karthikjr.web.app/api/profile.json"><img src="./assets/connect-bento.svg" width="100%" alt="JSON Profile Telemetry Endpoint" /></a>
 </p>
 
 <p align="center">
@@ -23,7 +31,3 @@
   <a href="https://devpost.com/loyolaignatiuskarthik">Devpost</a> &nbsp;·&nbsp;
   <code>karthikjr11@outlook.com</code>
 </p>
-
-```sh
-curl -s https://karthikjr.web.app/api/profile.json
-```
