@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 0 116 32" role="img" aria-label="@karthikjr_11">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b0e"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="114.50" height="30.50" rx="8" fill="url(#pillBg)" stroke="#27272a" stroke-opacity="1" stroke-width="1.1"/>
+  
+  <g transform="translate(13.7, 10)">
+    <path d="M2 2l3.4 4.2L2 10h1.4l2.7-3.1L8.5 10H10L6.4 5.5 9.6 2H8.2L5.7 4.7 3.5 2z" fill="none" stroke="#c8a96e" stroke-width="1.1" stroke-linejoin="round"/>
+  </g>
+  <text x="30.2" y="19.8" fill="#e4e4e7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="600" letter-spacing="0.2">@karthikjr_11</text>
+</svg>

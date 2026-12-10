@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 0 116 32" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b0e"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="114.50" height="30.50" rx="8" fill="url(#pillBg)" stroke="#27272a" stroke-opacity="1" stroke-width="1.1"/>
+  
+  <g transform="translate(25.6, 10)">
+    <rect x="1.5" y="1.5" width="9" height="9" rx="2" fill="none" stroke="#c8a96e" stroke-width="1.2"/><circle cx="4" cy="4.2" r="0.8" fill="#e4e4e7"/><line x1="4" y1="5.8" x2="4" y2="8.6" stroke="#e4e4e7" stroke-width="1.2" stroke-linecap="round"/><path d="M6.2 8.6V5.8h1.2c.8 0 1.2.5 1.2 1.2v1.6" fill="none" stroke="#e4e4e7" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="43.6" y="19.8" fill="#e4e4e7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.2">LinkedIn</text>
+</svg>

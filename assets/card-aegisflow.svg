@@ -1,38 +1,59 @@
-<svg width="424" height="224" viewBox="0 0 424 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AegisFlow — Zero-Egress Atlassian Forge SOC War Room">
+<svg width="532" height="240" viewBox="0 0 532 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AegisFlow — Zero-Egress Atlassian Forge SOC War Room">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .wire { stroke-dasharray: 4 8; animation: flow 1.8s linear infinite; }
   </style>
   <defs>
-    <radialGradient id="amberGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 20) rotate(135) scale(220 160)">
+    <radialGradient id="goldWash" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(490 24) rotate(140) scale(310 190)">
       <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="0.75" y="0.75" width="422.5" height="222.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="421" height="221" rx="11" fill="url(#amberGlow)"/>
+  <rect x="0.75" y="0.75" width="530.5" height="238.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="529" height="237" rx="11" fill="url(#goldWash)"/>
 
-  <!-- Header -->
-  <text x="22" y="28" fill="#c8a96e" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">02 // CODEGEIST 2026 ACTIVE BUILD</text>
-  <text x="402" y="28" fill="#10b981" font-size="10" font-weight="600" text-anchor="end" class="mono">ZERO EGRESS</text>
+  <text x="24" y="28" fill="#c8a96e" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">04 // CODEGEIST 2026 ENTRY</text>
+  <text x="508" y="28" fill="#10b981" font-size="10" font-weight="600" text-anchor="end" class="mono">RUNS ON ATLASSIAN · ZERO EGRESS</text>
 
-  <text x="22" y="54" fill="#f5f2ec" font-size="19" font-weight="700" letter-spacing="-0.02em" class="sans">AegisFlow SOC War Room</text>
-  <text x="22" y="75" fill="#a1a1aa" font-size="12" class="sans">In-tenant Atlassian Forge security triage correlating</text>
-  <text x="22" y="91" fill="#a1a1aa" font-size="12" class="sans">Jira alerts, Confluence runbooks &amp; Teamwork Graph.</text>
+  <text x="24" y="55" fill="#f5f2ec" font-size="20" font-weight="700" letter-spacing="-0.02em" class="sans">AegisFlow SOC War Room</text>
+  <text x="24" y="75" fill="#a1a1aa" font-size="12" class="sans">Autonomous Jira threat triage fusing Confluence, Teamwork Graph &amp; Claude (@forge/llm).</text>
 
-  <!-- Mini SOC War Room Telemetry Card with Blast Radius Gauge -->
-  <rect x="22" y="106" width="380" height="76" rx="8" fill="#101014" stroke="#27272a"/>
-  <!-- Circular Blast Radius Arc Gauge -->
-  <circle cx="58" cy="144" r="22" stroke="#27272a" stroke-width="4.5" fill="none"/>
-  <circle cx="58" cy="144" r="22" stroke="#c8a96e" stroke-width="4.5" stroke-dasharray="126 138" stroke-linecap="round" transform="rotate(-90 58 144)" fill="none"/>
-  <text x="58" y="147" fill="#f5f2ec" font-size="11.5" font-weight="700" text-anchor="middle" class="mono">94</text>
+  <!-- Visual War Room Architecture Panel -->
+  <rect x="24" y="92" width="484" height="108" rx="8" fill="#0e0e13" stroke="#27272a"/>
 
-  <text x="94" y="126" fill="#e4e4e7" font-size="10.5" font-weight="600" class="mono">TA0006 · MITRE Credential Access</text>
-  <text x="94" y="145" fill="#a1a1aa" font-size="10.5" class="mono">@forge/llm Claude · Runs on Atlassian</text>
-  <text x="94" y="164" fill="#a1a1aa" font-size="10.5" class="mono">6 MCP tools · Subtasks · SOC2 Postmortem</text>
+  <!-- Left Blast Radius Arc Gauge -->
+  <circle cx="84" cy="144" r="32" stroke="#27272a" stroke-width="5.5" fill="none"/>
+  <circle cx="84" cy="144" r="32" stroke="#c8a96e" stroke-width="5.5" stroke-dasharray="188 201" stroke-linecap="round" transform="rotate(-90 84 144)" fill="none"/>
+  <text x="84" y="147" fill="#f5f2ec" font-size="16" font-weight="700" text-anchor="middle" class="mono">94</text>
+  <text x="84" y="161" fill="#71717a" font-size="7.5" text-anchor="middle" class="mono">BLAST SCORE</text>
+  <text x="84" y="191" fill="#c8a96e" font-size="8.5" font-weight="600" text-anchor="middle" class="mono">MITRE TA0006</text>
 
-  <!-- Footer Stack -->
-  <text x="22" y="205" fill="#71717a" font-size="10.5" class="mono">Forge · Rovo Agent · MCP · SKILL.md · React</text>
-  <text x="402" y="205" fill="#c8a96e" font-size="10.5" font-weight="600" text-anchor="end" class="mono">OPEN SOURCE ↗</text>
+  <line x1="146" y1="104" x2="146" y2="188" stroke="#27272a"/>
+
+  <!-- Right 4-Step Flow Graph inside Panel -->
+  <path d="M 288 124 L 314 124" stroke="#c8a96e" stroke-width="1.4" class="wire"/>
+  <path d="M 288 168 L 314 168" stroke="#10b981" stroke-width="1.4" class="wire"/>
+  <path d="M 226 140 L 226 152" stroke="#38bdf8" stroke-width="1.4" class="wire"/>
+
+  <rect x="164" y="106" width="124" height="34" rx="6" fill="#14141b" stroke="#3f3f46"/>
+  <text x="226" y="121" fill="#e4e4e7" font-size="9.5" font-weight="600" text-anchor="middle" class="mono">JIRA TRIGGER</text>
+  <text x="226" y="133" fill="#71717a" font-size="8" text-anchor="middle" class="mono">avi:jira:created</text>
+
+  <rect x="314" y="106" width="176" height="34" rx="6" fill="#14141b" stroke="#c8a96e" stroke-opacity="0.55"/>
+  <text x="402" y="121" fill="#c8a96e" font-size="9.5" font-weight="600" text-anchor="middle" class="mono">IN-TENANT CLAUDE LLM</text>
+  <text x="402" y="133" fill="#a1a1aa" font-size="8" text-anchor="middle" class="mono">@forge/llm + Confluence CQL</text>
+
+  <rect x="164" y="152" width="124" height="34" rx="6" fill="#14141b" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="226" y="167" fill="#38bdf8" font-size="9.5" font-weight="600" text-anchor="middle" class="mono">TEAMWORK GRAPH</text>
+  <text x="226" y="179" fill="#a1a1aa" font-size="8" text-anchor="middle" class="mono">Responder Resolution</text>
+
+  <rect x="314" y="152" width="176" height="34" rx="6" fill="#14141b" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="402" y="167" fill="#10b981" font-size="9.5" font-weight="600" text-anchor="middle" class="mono">CLOSED-LOOP MCP</text>
+  <text x="402" y="179" fill="#a1a1aa" font-size="8" text-anchor="middle" class="mono">6 Tools · Subtasks · SOC2</text>
+
+  <text x="24" y="222" fill="#71717a" font-size="10.5" class="mono">TypeScript · Atlassian Forge · Rovo · MCP · UI Kit</text>
+  <text x="508" y="222" fill="#c8a96e" font-size="10.5" font-weight="600" text-anchor="end" class="mono">OPEN SOURCE ↗</text>
 </svg>

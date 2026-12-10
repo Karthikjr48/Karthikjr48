@@ -1,28 +1,40 @@
-<svg width="424" height="168" viewBox="0 0 424 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loyola AI Assistant — Dual-LLM Campus Assistant">
+<svg width="424" height="186" viewBox="0 0 424 186" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Loyola AI Assistant and Hardened Client Systems">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    @keyframes flow { to { stroke-dashoffset: -20; } }
+    .wire { stroke-dasharray: 3 7; animation: flow 1.8s linear infinite; }
   </style>
+  <defs>
+    <radialGradient id="emeraldWash" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 20) rotate(135) scale(220 150)">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-  <rect x="0.75" y="0.75" width="422.5" height="166.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="422.5" height="184.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="421" height="183" rx="11" fill="url(#emeraldWash)"/>
 
-  <text x="22" y="28" fill="#10b981" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">03 // PRODUCTION EDGE AI</text>
-  <text x="402" y="28" fill="#71717a" font-size="10" text-anchor="end" class="mono">CLOUDFLARE PAGES ↗</text>
+  <text x="22" y="28" fill="#10b981" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">05 // PRODUCTION EDGE AI</text>
+  <text x="402" y="28" fill="#10b981" font-size="10" font-weight="600" text-anchor="end" class="mono">HTTP 200 LIVE ↗</text>
 
-  <text x="22" y="54" fill="#f5f2ec" font-size="18" font-weight="700" letter-spacing="-0.02em" class="sans">Loyola AI Assistant</text>
-  <text x="22" y="75" fill="#a1a1aa" font-size="12" class="sans">Dual-mode institutional assistant with offline JSON</text>
-  <text x="22" y="91" fill="#a1a1aa" font-size="12" class="sans">fallback and deterministic domain guardrails.</text>
+  <text x="22" y="54" fill="#f5f2ec" font-size="18.5" font-weight="700" letter-spacing="-0.02em" class="sans">Loyola AI &amp; Web Systems</text>
+  <text x="22" y="74" fill="#a1a1aa" font-size="12" class="sans">Dual-LLM campus assistant (Groq + Gemini) on Cloudflare Pages</text>
+  <text x="22" y="90" fill="#a1a1aa" font-size="12" class="sans">with offline KB fallback, plus hardened PHP/PDO &amp; FastAPI scanner.</text>
 
-  <!-- Mini Routing Strip -->
-  <rect x="22" y="106" width="116" height="22" rx="5" fill="#141418" stroke="#27272a"/>
-  <text x="80" y="120.5" fill="#e4e4e7" font-size="9.5" text-anchor="middle" class="mono">Groq LLaMA-3.1</text>
-  <line x1="138" y1="117" x2="154" y2="117" stroke="#3f3f46" stroke-width="1.2"/>
-  <rect x="154" y="106" width="110" height="22" rx="5" fill="#141418" stroke="#27272a"/>
-  <text x="209" y="120.5" fill="#e4e4e7" font-size="9.5" text-anchor="middle" class="mono">Gemini Fallback</text>
-  <line x1="264" y1="117" x2="280" y2="117" stroke="#3f3f46" stroke-width="1.2"/>
-  <rect x="280" y="106" width="122" height="22" rx="5" fill="#141418" stroke="#10b981" stroke-opacity="0.45"/>
-  <text x="341" y="120.5" fill="#10b981" font-size="9.5" text-anchor="middle" class="mono">Offline JSON KB</text>
+  <!-- Routing Architecture Box -->
+  <rect x="22" y="106" width="380" height="44" rx="7" fill="#0e0e13" stroke="#27272a"/>
+  <line x1="138" y1="128" x2="156" y2="128" stroke="#10b981" stroke-width="1.4" class="wire"/>
+  <line x1="266" y1="128" x2="284" y2="128" stroke="#c8a96e" stroke-width="1.4" class="wire"/>
 
-  <text x="22" y="150" fill="#71717a" font-size="10.5" class="mono">JavaScript · Groq · Gemini · IndexedDB</text>
-  <text x="402" y="150" fill="#10b981" font-size="10.5" font-weight="600" text-anchor="end" class="mono">HTTP 200 LIVE</text>
+  <rect x="32" y="115" width="106" height="26" rx="5" fill="#14141b" stroke="#3f3f46"/>
+  <text x="85" y="131.5" fill="#e4e4e7" font-size="9.5" text-anchor="middle" class="mono">Groq LLaMA-3.1</text>
+
+  <rect x="156" y="115" width="110" height="26" rx="5" fill="#14141b" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="211" y="131.5" fill="#38bdf8" font-size="9.5" text-anchor="middle" class="mono">Gemini Fallback</text>
+
+  <rect x="284" y="115" width="108" height="26" rx="5" fill="#14141b" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="338" y="131.5" fill="#10b981" font-size="9.5" text-anchor="middle" class="mono">Offline JSON KB</text>
+
+  <text x="22" y="170" fill="#71717a" font-size="10.5" class="mono">Cloudflare Pages · FastAPI Scanner · Foodo (PHP/PDO)</text>
 </svg>

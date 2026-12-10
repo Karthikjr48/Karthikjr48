@@ -1,36 +1,54 @@
-<svg width="424" height="224" viewBox="0 0 424 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transaction-Autopilot — FinTech AI and Security Engine">
+<svg width="532" height="240" viewBox="0 0 532 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transaction-Autopilot — Autonomous FinTech Architecture">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
   </style>
   <defs>
-    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 20) rotate(135) scale(220 160)">
+    <radialGradient id="skyWash" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 20) rotate(140) scale(300 190)">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="0.75" y="0.75" width="422.5" height="222.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="421" height="221" rx="11" fill="url(#blueGlow)"/>
+  <rect x="0.75" y="0.75" width="530.5" height="238.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="529" height="237" rx="11" fill="url(#skyWash)"/>
 
-  <!-- Header -->
-  <text x="22" y="28" fill="#38bdf8" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">01 // FINTECH &amp; DISPUTE ENGINE</text>
-  <text x="402" y="28" fill="#71717a" font-size="10" text-anchor="end" class="mono">OPEN SOURCE ↗</text>
+  <text x="24" y="28" fill="#38bdf8" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">01 // FLAGSHIP FINTECH ENGINE</text>
+  <text x="508" y="28" fill="#71717a" font-size="10" text-anchor="end" class="mono">PAYPAL AI HACKATHON '26 ↗</text>
 
-  <text x="22" y="54" fill="#f5f2ec" font-size="19" font-weight="700" letter-spacing="-0.02em" class="sans">Transaction-Autopilot</text>
-  <text x="22" y="75" fill="#a1a1aa" font-size="12" class="sans">Autonomous PayPal Orders v2 checkout forensics,</text>
-  <text x="22" y="91" fill="#a1a1aa" font-size="12" class="sans">dispute rebuttal synthesis &amp; Resend recovery links.</text>
+  <text x="24" y="55" fill="#f5f2ec" font-size="20" font-weight="700" letter-spacing="-0.02em" class="sans">Transaction-Autopilot</text>
+  <text x="24" y="75" fill="#a1a1aa" font-size="12" class="sans">PayPal Orders v2 forensics, Customer Disputes API v1 rebuttal engine &amp; Resend recovery.</text>
 
-  <!-- Mini Verification Console Box -->
-  <rect x="22" y="106" width="380" height="76" rx="8" fill="#101014" stroke="#27272a"/>
-  <text x="34" y="125" fill="#10b981" font-size="10.5" font-weight="600" class="mono">PASS</text>
-  <text x="68" y="125" fill="#e4e4e7" font-size="10.5" class="mono">145 / 145 checks across 4 test suites</text>
-  <text x="34" y="144" fill="#c8a96e" font-size="10.5" font-weight="600" class="mono">AUTH</text>
-  <text x="68" y="144" fill="#a1a1aa" font-size="10.5" class="mono">HMAC-SHA256 webhooks · OAuth 2.0 · CSRF</text>
-  <text x="34" y="163" fill="#38bdf8" font-size="10.5" font-weight="600" class="mono">ARCH</text>
-  <text x="68" y="163" fill="#a1a1aa" font-size="10.5" class="mono">Groq LPU (&lt;1.2s) · Dual-port 3000 / 5000</text>
+  <!-- Mini Product Wireframe Container -->
+  <rect x="24" y="92" width="484" height="108" rx="8" fill="#0e0e13" stroke="#27272a"/>
+  <rect x="24" y="92" width="484" height="24" rx="8" fill="#14141b"/>
+  <rect x="24" y="108" width="484" height="8" fill="#14141b"/>
+  <circle cx="38" cy="104" r="2.8" fill="#ef4444" opacity="0.7"/>
+  <circle cx="48" cy="104" r="2.8" fill="#c8a96e" opacity="0.7"/>
+  <circle cx="58" cy="104" r="2.8" fill="#10b981" opacity="0.8"/>
+  <text x="72" y="107.5" fill="#71717a" font-size="9.5" class="mono">transaction-autopilot.onrender.com</text>
+  <text x="496" y="107.5" fill="#10b981" font-size="9.5" font-weight="600" text-anchor="end" class="mono">● PORT 3000 / 5000</text>
+  <line x1="24" y1="116" x2="508" y2="116" stroke="#27272a"/>
 
-  <!-- Footer Stack -->
-  <text x="22" y="205" fill="#71717a" font-size="10.5" class="mono">React 19 · TypeScript · Express · PayPal API</text>
-  <text x="402" y="205" fill="#38bdf8" font-size="10.5" font-weight="600" text-anchor="end" class="mono">LIVE DEMO</text>
+  <!-- Inside Wireframe: State Checks + Bar Chart -->
+  <text x="38" y="136" fill="#10b981" font-size="10" font-weight="600" class="mono">PASS</text>
+  <text x="72" y="136" fill="#e4e4e7" font-size="10.5" class="mono">Security Remediation (41/41)</text>
+  <text x="38" y="154" fill="#10b981" font-size="10" font-weight="600" class="mono">PASS</text>
+  <text x="72" y="154" fill="#e4e4e7" font-size="10.5" class="mono">PayPal OAuth &amp; Scopes (22/22)</text>
+  <text x="38" y="172" fill="#10b981" font-size="10" font-weight="600" class="mono">PASS</text>
+  <text x="72" y="172" fill="#e4e4e7" font-size="10.5" class="mono">Role Boundary Isolation (61/61)</text>
+  <text x="38" y="190" fill="#10b981" font-size="10" font-weight="600" class="mono">PASS</text>
+  <text x="72" y="190" fill="#e4e4e7" font-size="10.5" class="mono">SMTP &amp; PII Privacy (21/21)</text>
+
+  <!-- Right Side Gauge inside Wireframe -->
+  <line x1="318" y1="122" x2="318" y2="194" stroke="#27272a"/>
+  <text x="336" y="136" fill="#71717a" font-size="9.5" letter-spacing="0.06em" class="mono">TEST VERIFICATION</text>
+  <text x="336" y="163" fill="#f5f2ec" font-size="22" font-weight="700" class="mono">145<tspan fill="#71717a" font-size="13">/145</tspan></text>
+  <rect x="336" y="174" width="156" height="5" rx="2.5" fill="#1f1f26"/>
+  <rect x="336" y="174" width="156" height="5" rx="2.5" fill="#10b981"/>
+  <text x="336" y="191" fill="#38bdf8" font-size="9" class="mono">HMAC-SHA256 · Groq LLaMA-3.3</text>
+
+  <!-- Footer -->
+  <text x="24" y="222" fill="#71717a" font-size="10.5" class="mono">React 19 · TypeScript · Express · PayPal Orders v2</text>
+  <text x="508" y="222" fill="#38bdf8" font-size="10.5" font-weight="600" text-anchor="end" class="mono">VIEW SOURCE ↗</text>
 </svg>

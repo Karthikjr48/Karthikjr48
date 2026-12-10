@@ -1,0 +1,72 @@
+<svg width="424" height="186" viewBox="0 0 424 186" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical Arsenal — Languages, Security Tools, and Infrastructure">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="422.5" height="184.5" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+
+  <text x="22" y="28" fill="#38bdf8" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">06 // TECHNICAL ARSENAL</text>
+  <text x="402" y="28" fill="#71717a" font-size="10" text-anchor="end" class="mono">12 CORE TOOLS</text>
+  <text x="22" y="52" fill="#f5f2ec" font-size="18.5" font-weight="700" letter-spacing="-0.02em" class="sans">Engineering &amp; SecOps Stack</text>
+
+  <!-- 4x3 Clean Vector Tile Matrix (x step=97, y step=37, tile=88x29) -->
+  <g transform="translate(22, 65)">
+    <!-- Row 1: Core Languages & UI -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <rect x="8" y="7.5" width="14" height="14" rx="3" fill="#3178c6"/><text x="15" y="17.5" fill="#ffffff" font-size="7.2" font-weight="700" text-anchor="middle" class="mono">TS</text>
+      <text x="26.5" y="18" fill="#e4e4e7" font-size="9.4" class="mono">TypeScript</text>
+
+      <rect x="97" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <circle cx="111" cy="14.5" r="4.8" fill="#3572A5"/><circle cx="114" cy="14.5" r="2" fill="#f1e05a"/>
+      <text x="123" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Python 3</text>
+
+      <rect x="194" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <ellipse cx="208.5" cy="14.5" rx="5.8" ry="2.4" stroke="#61DAFB" stroke-width="1.1"/><ellipse cx="208.5" cy="14.5" rx="5.8" ry="2.4" transform="rotate(60 208.5 14.5)" stroke="#61DAFB" stroke-width="1.1"/><circle cx="208.5" cy="14.5" r="1.4" fill="#61DAFB"/>
+      <text x="220.5" y="18" fill="#e4e4e7" font-size="9.4" class="mono">React 19</text>
+
+      <rect x="291" y="0" width="89" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <polygon points="305.5,8 311,11.2 311,17.8 305.5,21 300,17.8 300,11.2" stroke="#10b981" stroke-width="1.25" fill="none"/>
+      <text x="318" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Node.js</text>
+    </g>
+
+    <!-- Row 2: Frameworks & AI -->
+    <g transform="translate(0, 37)">
+      <rect x="0" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <circle cx="14.5" cy="14.5" r="5.2" stroke="#10b981" stroke-width="1.2" fill="none"/><path d="M12.5 14.5 L15.5 11.5 L14.5 14.5 L16.5 14.5 L13.5 17.5" stroke="#10b981" stroke-width="1.1"/>
+      <text x="26" y="18" fill="#e4e4e7" font-size="9.4" class="mono">FastAPI</text>
+
+      <rect x="97" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#c8a96e" stroke-opacity="0.5"/>
+      <path d="M111.5 9 L117 18.5 H106 Z" stroke="#c8a96e" stroke-width="1.2" fill="none"/>
+      <text x="122.5" y="18" fill="#c8a96e" font-size="9.4" font-weight="600" class="mono">Forge MCP</text>
+
+      <rect x="194" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <circle cx="208.5" cy="14.5" r="5.2" stroke="#c8a96e" stroke-width="1.2" fill="none"/><circle cx="208.5" cy="14.5" r="1.9" fill="#c8a96e"/>
+      <text x="220" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Groq LLM</text>
+
+      <rect x="291" y="0" width="89" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <path d="M300.5 17.5 Q305.5 10 311 17.5" stroke="#f97316" stroke-width="1.35" fill="none"/><circle cx="305.5" cy="11.5" r="1.4" fill="#f97316"/>
+      <text x="316.5" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Cloudflare</text>
+    </g>
+
+    <!-- Row 3: SecOps & Infra -->
+    <g transform="translate(0, 74)">
+      <rect x="0" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <path d="M9 18.5 C11 11, 15.5 10, 18.5 18.5" stroke="#38bdf8" stroke-width="1.3" fill="none"/>
+      <text x="24.5" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Wireshark</text>
+
+      <rect x="97" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <path d="M111.5 9 L117 11.8 V15.5 C117 18.2 114.2 20 111.5 21 C108.8 20 106 18.2 106 15.5 V11.8 L111.5 9 Z" stroke="#a78bfa" stroke-width="1.2" fill="none"/>
+      <text x="123" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Suricata</text>
+
+      <rect x="194" y="0" width="88" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <ellipse cx="208.5" cy="11.5" rx="5.2" ry="2" stroke="#818cf8" stroke-width="1.1"/><path d="M203.3 11.5 V17.2 C203.3 18.3 213.7 18.3 213.7 17.2 V11.5" stroke="#818cf8" stroke-width="1.1"/>
+      <text x="220.5" y="18" fill="#e4e4e7" font-size="9.4" class="mono">MySQL</text>
+
+      <rect x="291" y="0" width="89" height="29" rx="6" fill="#101014" stroke="#27272a"/>
+      <circle cx="303.5" cy="11.5" r="1.9" fill="#10b981"/><circle cx="303.5" cy="18" r="1.9" fill="#10b981"/><circle cx="309.5" cy="14.8" r="1.9" fill="#10b981"/><line x1="303.5" y1="13.4" x2="303.5" y2="16.1" stroke="#10b981" stroke-width="1.15"/><line x1="305.4" y1="12.5" x2="308" y2="14" stroke="#10b981" stroke-width="1.15"/>
+      <text x="317" y="18" fill="#e4e4e7" font-size="9.4" class="mono">Git / CI</text>
+    </g>
+  </g>
+</svg>
