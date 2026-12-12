@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://karthikjr.web.app/"><img src="./assets/btn-portfolio.svg" width="13.7%" alt="Portfolio" /></a> <a href="https://karthikjr.web.app/assets/Karthik_P_Resume.pdf"><img src="./assets/btn-resume.svg" width="13.7%" alt="Resume" /></a> <a href="https://hackerone.com/karthikjr"><img src="./assets/btn-hackerone.svg" width="13.7%" alt="HackerOne" /></a> <a href="https://www.linkedin.com/in/karthikjr48/"><img src="./assets/btn-linkedin.svg" width="13.7%" alt="LinkedIn" /></a> <a href="https://x.com/karthikjr_11"><img src="./assets/btn-x.svg" width="13.7%" alt="@karthikjr_11" /></a> <a href="https://devpost.com/loyolaignatiuskarthik"><img src="./assets/btn-devpost.svg" width="13.7%" alt="Devpost" /></a> <a href="mailto:karthikjr11@outlook.com"><img src="./assets/btn-email.svg" width="13.7%" alt="Email" /></a>
+  <a href="https://karthikjr.web.app/"><img src="./assets/btn-portfolio.svg" width="13.7%" alt="Portfolio" /></a> <a href="https://karthikjr.web.app/assets/Karthik_P_Resume.pdf"><img src="./assets/btn-resume.svg" width="13.7%" alt="Resume" /></a> <a href="https://hackerone.com/karthikjr"><img src="./assets/btn-hackerone.svg" width="13.7%" alt="HackerOne" /></a> <a href="https://www.linkedin.com/in/karthikjr11/"><img src="./assets/btn-linkedin.svg" width="13.7%" alt="LinkedIn" /></a> <a href="https://x.com/karthikjr_11"><img src="./assets/btn-x.svg" width="13.7%" alt="@karthikjr_11" /></a> <a href="https://devpost.com/loyolaignatiuskarthik"><img src="./assets/btn-devpost.svg" width="13.7%" alt="Devpost" /></a> <a href="mailto:karthikjr11@outlook.com"><img src="./assets/btn-email.svg" width="13.7%" alt="Email" /></a>
 </p>
 
 <p align="center">
