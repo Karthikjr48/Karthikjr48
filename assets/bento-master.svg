@@ -355,7 +355,7 @@
     <text x="414" y="1136" fill="#a1a1aa" font-size="9.5" text-anchor="end" class="mono">6 PUBLIC REPOS</text>
 
     <text x="464" y="986" fill="#38bdf8" font-size="10" font-weight="600" letter-spacing="0.1em" class="mono">SOURCE BYTES // VELOCITY</text>
-    <text x="826" y="986" fill="#a1a1aa" font-size="9.5" text-anchor="end" class="mono">2026-12-17 07:51 UTC</text>
+    <text x="826" y="986" fill="#a1a1aa" font-size="9.5" text-anchor="end" class="mono">2026-12-17 17:26 UTC</text>
     <line x1="464" y1="997" x2="826" y2="997" stroke="#1f1f23"/>
 
     <rect x="464" y="1012" width="362" height="8" rx="4" fill="#18181b"/>
