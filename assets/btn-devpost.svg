@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="88" height="32" viewBox="0 0 88 32" role="img" aria-label="Devpost">
   <defs>
     <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070c16"/>
-      <stop offset="100%" stop-color="#03050a"/>
+      <stop offset="0%" stop-color="#0d0d10"/>
+      <stop offset="100%" stop-color="#09090b"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="86.50" height="30.50" rx="8" fill="url(#pillBg)" stroke="#1e293b" stroke-opacity="1" stroke-width="1.15"/>
+  <rect x="0.75" y="0.75" width="86.50" height="30.50" rx="8" fill="url(#pillBg)" stroke="#27272a" stroke-opacity="1" stroke-width="1.15"/>
   
   <g transform="translate(13, 10)">
-    <polygon points="6,1.3 10.2,3.7 10.2,8.3 6,10.7 1.8,8.3 1.8,3.7" fill="none" stroke="#c8a96e" stroke-width="1.2" stroke-linejoin="round"/><circle cx="6" cy="6" r="1.4" fill="#e2e8f0"/>
+    <polygon points="6,1.3 10.2,3.7 10.2,8.3 6,10.7 1.8,8.3 1.8,3.7" fill="none" stroke="#c8a96e" stroke-width="1.2" stroke-linejoin="round"/><circle cx="6" cy="6" r="1.4" fill="#e4e4e7"/>
   </g>
-  <text x="32" y="20" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.15">Devpost</text>
+  <text x="32" y="20" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.15">Devpost</text>
 </svg>

@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <a href="https://karthikjr.web.app/"><img src="./assets/studio-master.svg" width="100%" alt="Karthik Jr — Web Security &amp; Full-Stack Developer" /></a>
+  <a href="https://karthikjr.web.app/"><img src="./assets/bento-master.svg" width="100%" alt="Karthik Jr — Web Security &amp; Full-Stack Developer" /></a>
 </p>
 
 <p align="center">
